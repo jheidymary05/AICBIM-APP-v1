@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="sharedpref" path="secure_auth_prefs.xml" />
+        <exclude domain="sharedpref" path="aicbim_pending.xml" />
+        <exclude domain="sharedpref" path="aicbim_audit.xml" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="sharedpref" path="secure_auth_prefs.xml" />
+        <exclude domain="sharedpref" path="aicbim_pending.xml" />
+        <exclude domain="sharedpref" path="aicbim_audit.xml" />
+    </device-transfer>
+</data-extraction-rules>

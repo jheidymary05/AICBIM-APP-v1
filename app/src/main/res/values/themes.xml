@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AICBIMClientes" parent="android:Theme.Material.Light.NoActionBar">
+        <!-- Hace que la barra de estado superior sea transparente para que el gradiente suba hasta el borde -->
+        <item name="android:windowTranslucentStatus">false</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/white</item>
+    </style>
+</resources>
